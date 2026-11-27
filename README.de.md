@@ -59,11 +59,18 @@ Ohne Installation aus dem Repo: `PYTHONPATH=src python3 -m trmmwebrelay`.
 
 - **Hilfe**: [Handbuch](https://docs.bashclub.org/s/trmm-web-relay), vor allem *Fehlerbehebung und FAQ*.
 - **Fehler, Fragen, Wünsche**: [Issues](https://code.bashclub.org/bashclub/trmm-web-relay/issues). Dafür ist ein Konto bei code.bashclub.org nötig, die Anmeldung geht auch mit GitHub.
-- **Kommerzieller Support**, Einrichtung und Wartung: [Spille IT Solutions](https://spille-it.de), [kontakt@spille-it.de](mailto:kontakt@spille-it.de).
 - **Entwicklung unterstützen**: [ko-fi.com/thorakel](https://ko-fi.com/A0A1J73JR).
+
+## Nutzung, Gewährleistung und Haftung
+
+TRMM Web-Relay ist freie Software der bashclub-Community. Sie wird unentgeltlich und außerhalb einer Geschäftstätigkeit unter der GPL-3.0-or-later bereitgestellt: ohne Preis, ohne personenbezogene Daten als Gegenleistung und ohne Vertrag. Private Nutzung ist
+ausdrücklich geduldet und erfolgt auf eigene Gefahr. Die Software kommt ohne Gewährleistung, wie in der Lizenz
+beschrieben; ein Anspruch auf Support, Fehlerbehebung oder Updates besteht nicht.
+
+Die Haftung ist ausgeschlossen, soweit das gesetzlich zulässig ist. Zwingende gesetzliche Haftung bleibt unberührt.
 
 ## Lizenz und Mitarbeit
 
 GPL-3.0-or-later. Beiträge als Pull Request, siehe `CONTRIBUTING.md`.
 
-Maintainer: Thorsten Spille, [Spille IT Solutions](https://spille-it.de), bashclub.
+Maintainer: Thorsten Spille, bashclub.
