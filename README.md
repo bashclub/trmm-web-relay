@@ -51,11 +51,16 @@ trmm-web-relay desktop    # create the launcher (--remove: remove it)
 
 - **Help**: [handbook](https://docs.bashclub.org/s/trmm-web-relay) (German), especially *Fehlerbehebung und FAQ* (troubleshooting).
 - **Bugs, questions, wishes**: [issues](https://code.bashclub.org/bashclub/trmm-web-relay/issues). An account on code.bashclub.org is needed, you can sign in with GitHub.
-- **Commercial support**, setup and maintenance: [Spille IT Solutions](https://spille-it.de), [kontakt@spille-it.de](mailto:kontakt@spille-it.de).
 - **Support the development**: [ko-fi.com/thorakel](https://ko-fi.com/A0A1J73JR).
+
+## Use, warranty and liability
+
+TRMM Web-Relay is free software of the bashclub community, supplied free of charge and outside the course of a commercial activity under GPL-3.0-or-later: no price, no personal data in return, no contract. Private use is expressly tolerated and at your own
+risk. The software comes without warranty as set out in the licence; there is no claim to support, fixes or updates.
+Liability is excluded to the extent permitted by law; mandatory statutory liability remains unaffected.
 
 ## License and contributing
 
 GPL-3.0-or-later. Contributions as pull requests, see `CONTRIBUTING.md`.
 
-Maintainer: Thorsten Spille, [Spille IT Solutions](https://spille-it.de), bashclub.
+Maintainer: Thorsten Spille, bashclub.
