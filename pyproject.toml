@@ -16,7 +16,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://code.bashclub.org/bashclub/trmm-web-relay"
-Documentation = "https://docs.bashclub.org/s/trmm-web-relay"
+Documentation = "https://man.bashclub.org/trmm-web-relay/"
 
 [project.scripts]
 trmm-web-relay = "trmmwebrelay.cli:main"

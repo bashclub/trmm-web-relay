@@ -8,7 +8,7 @@ Gefällt dir TRMM Web-Relay?
 
 > Entwicklung: https://code.bashclub.org/bashclub/trmm-web-relay
 >
-> Handbuch (ohne Anmeldung): https://docs.bashclub.org/s/trmm-web-relay
+> Handbuch (ohne Anmeldung): https://man.bashclub.org/trmm-web-relay/
 
 Weboberflächen in Kundennetzen bei Bedarf öffnen, ohne dauerhafte VPN-Tunnel. Ein Klick auf der lokalen Steuerseite startet über [Tactical RMM](https://github.com/amidaware/tacticalrmm) einen zeitbegrenzten Reverse-SOCKS-Tunnel auf einem Agenten beim Kunden. Ein eigenes Browserprofil öffnet dann die echte Adresse des Ziels, z. B. `https://192.168.1.1`.
 
@@ -34,7 +34,7 @@ Agenten: Linux und macOS (Windows geplant). Client: Linux, macOS, Windows (Windo
 4. **Sprung-Host**: In der Einrichtung den Installer herunterladen und auf einem Linux-Server mit Podman ausführen (`bash trmm-web-relay-sprunghost-*.sh`), TCP 22222 freigeben, Fingerabdruck im Client bestätigen.
 5. **Benutzen**: In der Steuerseite bei einer Site „Bearbeiten“, Websites eintragen, „Verbinden“.
 
-Ausführlich: [Schnellstart im Handbuch](https://docs.bashclub.org/s/trmm-web-relay).
+Ausführlich: [Schnellstart im Handbuch](https://man.bashclub.org/trmm-web-relay/schnellstart/).
 
 ## Befehle
 
@@ -51,13 +51,13 @@ Ohne Installation aus dem Repo: `PYTHONPATH=src python3 -m trmmwebrelay`.
 
 ## Dokumentation
 
-- Handbuch: https://docs.bashclub.org/s/trmm-web-relay (Quelle: `docs/handbuch/`)
+- Handbuch: https://man.bashclub.org/trmm-web-relay/ (Quelle: `docs/handbuch/`)
 - Entscheidungen: `docs/adr/`
 - Sprung-Host im Detail: `docs/sprunghost.md`
 
 ## Support
 
-- **Hilfe**: [Handbuch](https://docs.bashclub.org/s/trmm-web-relay), vor allem *Fehlerbehebung und FAQ*.
+- **Hilfe**: [Handbuch](https://man.bashclub.org/trmm-web-relay/), vor allem *Fehlerbehebung und FAQ*.
 - **Fehler, Fragen, Wünsche**: [Issues](https://code.bashclub.org/bashclub/trmm-web-relay/issues). Dafür ist ein Konto bei code.bashclub.org nötig, die Anmeldung geht auch mit GitHub.
 - **Entwicklung unterstützen**: [ko-fi.com/thorakel](https://ko-fi.com/A0A1J73JR).
 

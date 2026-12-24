@@ -8,7 +8,7 @@ Like TRMM Web-Relay?
 
 > Development takes place at https://code.bashclub.org/bashclub/trmm-web-relay
 >
-> Handbook (German, no login required): https://docs.bashclub.org/s/trmm-web-relay
+> Handbook (German, no login required): https://man.bashclub.org/trmm-web-relay/
 
 Open web interfaces in customer networks on demand, without permanent VPN tunnels. One click on the local control page makes [Tactical RMM](https://github.com/amidaware/tacticalrmm) start a time-limited reverse SOCKS tunnel on an agent at the customer site. A dedicated browser profile then opens the real address of the target, e.g. `https://192.168.1.1`.
 
@@ -49,7 +49,7 @@ trmm-web-relay desktop    # create the launcher (--remove: remove it)
 
 ## Support
 
-- **Help**: [handbook](https://docs.bashclub.org/s/trmm-web-relay) (German), especially *Fehlerbehebung und FAQ* (troubleshooting).
+- **Help**: [handbook](https://man.bashclub.org/trmm-web-relay/) (German), especially *Fehlerbehebung und FAQ* (troubleshooting).
 - **Bugs, questions, wishes**: [issues](https://code.bashclub.org/bashclub/trmm-web-relay/issues). An account on code.bashclub.org is needed, you can sign in with GitHub.
 - **Support the development**: [ko-fi.com/thorakel](https://ko-fi.com/A0A1J73JR).
 

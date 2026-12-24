@@ -1,8 +1,7 @@
 # Handbuch TRMM Web-Relay: Regeln für Autoren
 
-Das Handbuch entsteht hier im Repo und wird nach Outline veröffentlicht:
-- öffentlich, ohne Login: https://docs.bashclub.org/s/trmm-web-relay
-- mit Login (für Autoren beim Veröffentlichen): (Adresse steht in `_collection.md`, Feld `outline`)
+Das Handbuch entsteht hier im Repo und erscheint öffentlich, ohne Login, auf https://man.bashclub.org/trmm-web-relay/
+(Workflow `man`, siehe Veröffentlichen). Die alten Adressen auf docs.bashclub.org leiten dorthin weiter.
 
 **Git ist die Quelle.** Änderungen direkt in Outline werden beim nächsten Veröffentlichen überschrieben. Jede Seite
 in Outline endet mit einem Link auf ihre Datei hier.
