@@ -33,7 +33,6 @@ jobs:
           project: trmm-web-relay
           source: src/docs/handbuch
           out: build/man
-          shares: trmm-web-relay
           deploy: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
           deploy-host: ${{ secrets.DOCS_DEPLOY_HOST }}
           deploy-key: ${{ secrets.DOCS_DEPLOY_KEY }}
