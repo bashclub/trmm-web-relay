@@ -12,7 +12,7 @@ Repository: https://code.bashclub.org/bashclub/trmm-web-relay. Lizenz GPL-3.0-or
 - **Nichts Internes im Repo**: keine Kundennamen, eigenen Hostnamen, Netze oder Fingerabdrücke; Beispiele mit `example.com` und Dokumentationsnetzen (`203.0.113.0/24`, `192.168.1.0/24`). Interne Notizen gehören in `CLAUDE.local.md` (nicht versioniert).
 - **Produktive Systeme nicht anfassen**: TRMM und Kundengeräte sind produktiv. Lesende API-Aufrufe sind in Ordnung; Skripte auf Kundengeräten und Schreiben in TRMM nur nach ausdrücklicher Freigabe.
 - Das Werkzeug ist allgemein für MSPs: keine Voreinstellungen für einen bestimmten MSP im Code.
-- Änderungen an Verhalten, Einstellungen, Befehlen oder Meldungen ziehen das Handbuch im selben Commit nach (`tests/handbuch.sh` prüft Referenz und Aufbereitung).
+- Änderungen an Verhalten, Einstellungen, Befehlen oder Meldungen ziehen das Handbuch im selben Commit nach (`tests/handbuch.sh` prüft Referenz, Köpfe und Links).
 
 ## Aufbau
 

@@ -1,7 +1,7 @@
 #!/bin/bash
 # SPDX-License-Identifier: GPL-3.0-or-later
 # shellcheck disable=SC2016 # eval mit einfachen Anführungszeichen: Variablen erst beim Auswerten
-# Handbuch (docs/handbuch): Referenz vollständig, Artikel lassen sich für Outline aufbereiten.
+# Handbuch (docs/handbuch): Referenz vollständig, Artikel mit Kopf und gültigen Links.
 # Ohne Netz, ohne TRMM. Aufruf im Wurzelverzeichnis des Repos: tests/handbuch.sh
 repo=$(cd "$(dirname "$0")/.." && pwd)
 docs=$repo/docs/handbuch
@@ -39,9 +39,9 @@ done
 
 # alle Artikel: Kopf, keine Überschrift erster Ebene, Links auf vorhandene Dateien
 while IFS=$'\t' read -r file _; do
-	check "aufbereitbar: $file" eval '"$docs/render.py" render "$docs/$file" --allow-missing > /dev/null'
-done < <("$docs/render.py" list)
-check "aufbereitbar: _collection.md" eval '"$docs/render.py" render "$docs/_collection.md" --allow-missing > /dev/null'
+	check "Kopf und Links: $file" eval '"$docs/check.py" check "$docs/$file"'
+done < <("$docs/check.py" list)
+check "Kopf und Links: _collection.md" eval '"$docs/check.py" check "$docs/_collection.md"'
 
 # kein Text hinter einem schließenden ``` (Markdown nähme ihn als Sprache des Blocks)
 check "kein Text hinter \`\`\`" eval '! grep -rnE "^\`\`\` +[^ ]" "$docs"'
