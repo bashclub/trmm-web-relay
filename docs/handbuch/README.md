@@ -54,6 +54,14 @@ Das Handbuch beschreibt die aktuelle Version (siehe `_collection.md`). Neue Funk
 - Auf Tickets mit voller Adresse, nur wenn sie dem Leser weiterhelfen.
 
 ## Veröffentlichen
+**Outline wird abgelöst:** Das Handbuch erscheint auf `https://man.bashclub.org/trmm-web-relay/` (Workflow
+`.forgejo/workflows/man.yml`, Baustein `man` aus `bashclub/ci-tools`, MkDocs + Material). Jeder PR baut und prüft
+es (`mkdocs build --strict`, CSP) und legt die Seite als Artefakt ab; jeder Push auf main liefert es aus, ein
+manueller Start des Workflows rollt neu aus. Nach Outline schreibt die CI nicht mehr, `handbuch.yml` prüft nur noch
+(`tests/handbuch.sh`). Was folgt, beschreibt das alte Verfahren und entfällt mit dem Abschalten von Outline;
+`outline` und `outline_id` im Kopf bleiben stehen, daraus entstehen die Weiterleitungen der alten Adressen.
+Die Adressen auf man.bashclub.org lassen die Nummern weg (`01-bereich/02-artikel.md` → `/trmm-web-relay/bereich/artikel/`).
+
 `render.py` bereitet eine Datei für Outline auf: Kopf entfernt, Links auf Outline-Adressen, am Ende ein Link
 „Weiter“ auf den nächsten Artikel in der Reihenfolge von `render.py list` (nach dem letzten Artikel eines Bereichs der
 nächste Bereich), der Hinweis auf die Quelle; davor der Ko-fi-Block (Tabelle mit einer zentrierten Spalte:
